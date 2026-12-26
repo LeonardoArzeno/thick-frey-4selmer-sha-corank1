@@ -3,7 +3,8 @@
 **Author:** Leonardo Arzeno ([ORCID 0009-0006-0536-4673](https://orcid.org/0009-0006-0536-4673))  
 **Date:** December 25, 2026 (`v1.0.0`)  
 **MSC 2020:** `Primary 11G05, 11N36; Secondary 11R11, 11L40, 11N13`  
-**Repository:** https://github.com/LeonardoArzeno/thick-frey-4selmer-sha-corank1
+**Repository:** https://github.com/LeonardoArzeno/thick-frey-4selmer-sha-corank1  
+**Zenodo DOI:** [10.5281/zenodo.25648943](https://doi.org/10.5281/zenodo.25648943) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25648943.svg)](https://doi.org/10.5281/zenodo.25648943)
 
 ## Overview
 
