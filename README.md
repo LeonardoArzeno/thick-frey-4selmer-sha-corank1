@@ -1,10 +1,10 @@
 # Exact 4-Selmer Cassels–Tate Laws in Q(ζ_8), Positive-Density Non-Trivial Sha[2^∞] ≅ (Z/2Z)^2, and 75% Exact 2^∞-Selmer Corank ≤ 1 on Thickened Frey Prime Triples
 
 **Author:** Leonardo Arzeno ([ORCID 0009-0006-0536-4673](https://orcid.org/0009-0006-0536-4673))  
-**Date:** December 25, 2026 (`v1.0.0`)  
+**Date:** December 25, 2026 (`v1.0.1`)  
 **MSC 2020:** `Primary 11G05, 11N36; Secondary 11R11, 11L40, 11N13`  
 **Repository:** https://github.com/LeonardoArzeno/thick-frey-4selmer-sha-corank1  
-**Zenodo DOI:** [10.5281/zenodo.25648943](https://doi.org/10.5281/zenodo.25648943) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25648943.svg)](https://doi.org/10.5281/zenodo.25648943)
+**Zenodo DOI:** [10.5281/zenodo.25700576](https://doi.org/10.5281/zenodo.25700576) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25700576.svg)](https://doi.org/10.5281/zenodo.25700576)
 
 ## Overview
 
@@ -18,8 +18,8 @@ Builds on the Lean-4 verified 32-cell 2-Selmer table of Paper 13 (doi:10.5281/ze
 
 | File | Size (bytes) | MD5 |
 |---|---:|---|
-| `paper/Artigo7_Thick_Frey_4Selmer_Sha_Corank1_BSD.pdf` | 630,596 | `E41075808CC13B14725B109FE1AE6B8D` |
-| `paper/Artigo7_Thick_Frey_4Selmer_Sha_Corank1_BSD.tex` | 62,943 | `6B2327E900369E4DDE5FD9565DB167EE` |
+| `paper/Artigo7_Thick_Frey_4Selmer_Sha_Corank1_BSD.pdf` | 630,923 | `DC73E16E4D30969CBA6565778552A507` |
+| `paper/Artigo7_Thick_Frey_4Selmer_Sha_Corank1_BSD.tex` | 63,202 | `03E2337D739BCA6BC19AD053A8BD7686` |
 | `scripts/verify_frey_4selmer_sha.py` | 20,936 | `28BA464A7E095DC8B3E3AA1A8E6DE689` |
 
 ## Reproducing Verification & PDF
